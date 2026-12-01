@@ -1,4 +1,4 @@
-AOC 2025
+AOC
 
 Using
 - ocaml 5.4.0
