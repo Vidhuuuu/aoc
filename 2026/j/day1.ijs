@@ -1,4 +1,4 @@
-ids =: 0 ". 'm' fread '../input/day1/sample'
+ids =: 0 ". 'm' fread '../input/day1/real'
 freq =: (~. ids) ,. #/.~ ids
 
 asc =: freq /: 1 {"1 freq
